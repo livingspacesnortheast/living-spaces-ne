@@ -1,3 +1,11 @@
-# frontend-usi
-**Urban Structure Interiors – Frontend Website**  
-A modern, minimalist, and responsive frontend website for Urban Structure Interiors, showcasing its interior design and construction services. Built using HTML, CSS, and JavaScript, with a clean UI, elegant layouts, and a user-friendly browsing experience. 
+# Living Spaces Northeast
+
+A responsive landing page for Living Spaces Northeast, built with plain HTML, CSS and JavaScript.
+
+## Preview
+
+Open `index.html` in a browser. The page uses remote Google Fonts and Unsplash images, so those visuals require an internet connection.
+
+## Contact
+
+The “Start a conversation” link opens an email to urbanstructureinteriors@gmail.com.
